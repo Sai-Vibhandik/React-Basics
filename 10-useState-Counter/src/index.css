@@ -1,0 +1,74 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  background-color: #e0f2f1; /* mint background */
+}
+
+.mainDiv {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main {
+  background-color: #ffffff;
+  height: 500px;
+  width: 400px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 10px 25px rgba(0, 150, 136, 0.2);
+}
+
+.screen {
+  background-color: #e0f7fa;
+  font-size: 70px;
+  width: 80%;
+  margin: 20px;
+  border-radius: 20px;
+  text-align: center;
+  color: #00796b;
+  padding: 20px 0;
+}
+
+.btn {
+  height: 250px;
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.btn button {
+  height: 50px;
+  background-color: #4db6ac;
+  font-size: 18px;
+  border: none;
+  border-radius: 15px;
+  text-align: center;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  box-shadow: 0 4px 0 #26a69a;
+}
+
+.btn button:hover {
+  background-color: #26a69a;
+  transform: scale(1.05);
+}
+
+.btn button:active {
+  background-color: #00796b;
+  transform: scale(0.95) translateY(3px);
+  box-shadow: 0 2px 0 #004d40;
+}

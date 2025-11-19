@@ -1,0 +1,38 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+html,body{
+  height: 100%;
+  width:100%;
+  background: #111;
+  color:#fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+div{
+  margin: 50px;
+  padding:10px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+button{
+  background-color: #fff;
+  color: gray;
+  height: 100px;
+  width: 200px;
+  text-align: center;
+  font-size: 30px;
+  border-radius: 20px;
+}
+
+button:active{
+  transform: scale(0.95);
+  background-color: gainsboro;
+}

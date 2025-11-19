@@ -1,0 +1,44 @@
+*{
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+html,body{
+  height: 100%;
+  width: 100%;
+}
+
+
+.light{
+  display: flex;
+  background-color: beige;
+  color: black;
+  justify-content: space-between;
+  padding: 20px 40px;
+}
+.dark{
+  display: flex;
+  background-color:black;
+  color: beige;
+  justify-content: space-between;
+  padding: 20px 40px;
+}
+
+.nav2{
+  display:flex;
+  gap: 30px;
+}
+
+button{
+  padding: 15px 20px;
+  margin: 20px;
+  border-radius: 10px;
+  border: none;
+  background-color: bisque;
+}
+
+button:active{
+  transform: scale(95%);
+}
